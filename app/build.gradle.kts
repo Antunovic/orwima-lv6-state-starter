@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.lv6"
+    namespace = "com.example.lv5"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.lv6"
+        applicationId = "com.example.lv5"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
